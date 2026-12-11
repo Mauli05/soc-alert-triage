@@ -1,4 +1,4 @@
-# ML Project 5 — SOC Alert Triage: True vs Benign vs False Positive
+# SOC Alert Triage: True vs Benign vs False Positive
 
 Reduces alert fatigue by predicting, for every incident, whether it is a **TruePositive**, **BenignPositive** or
 **FalsePositive**, using the schema of Microsoft's **GUIDE** dataset (~1M real, analyst-graded incidents). Evidence rows
@@ -17,7 +17,7 @@ flowchart LR
 ## Project structure
 
 ```
-ml5_soc_alert_triage/
+soc-alert-triage/
 ├── data/sample/GUIDE_Train.csv, GUIDE_Test.csv   # GUIDE-format synthetic evidence (6,000 + 2,500 incidents)
 ├── notebooks/01_end_to_end_alert_triage.ipynb
 ├── src/
@@ -34,7 +34,7 @@ ml5_soc_alert_triage/
 ## Quick start
 
 ```bash
-cd ml5_soc_alert_triage
+cd soc-alert-triage
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
